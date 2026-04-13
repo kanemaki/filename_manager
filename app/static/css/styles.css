@@ -1,0 +1,9 @@
+body {
+  min-height: 100vh;
+}
+
+#filenamePreview,
+#nextNumber {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  letter-spacing: 0.05em;
+}

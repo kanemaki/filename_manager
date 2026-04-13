@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8 col-xl-7">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4 p-md-5">
+        <h2 class="h4 mb-4">Reserve New Filename</h2>
+
+        <div id="alertArea"></div>
+
+        <form id="reservationForm" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="module" class="form-label">Module</label>
+              <select id="module" name="module" class="form-select" required>
+                <option value="" selected disabled>Select module</option>
+                {% for code, label in modules.items() %}
+                <option value="{{ code }}">{{ code }} - {{ label }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label for="fileType" class="form-label">Type</label>
+              <select id="fileType" name="type" class="form-select" required>
+                <option value="" selected disabled>Select type</option>
+                {% for code, label in types.items() %}
+                <option value="{{ code }}">{{ code }} - {{ label }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label for="author" class="form-label">Programmer Name</label>
+              <input id="author" name="author" type="text" class="form-control" maxlength="120" required placeholder="Enter your name">
+            </div>
+
+            <div class="col-md-6">
+              <label for="nextNumber" class="form-label">Next Available Number</label>
+              <input id="nextNumber" type="text" class="form-control" readonly placeholder="--">
+            </div>
+
+            <div class="col-md-6">
+              <label for="filenamePreview" class="form-label">Filename Preview</label>
+              <input id="filenamePreview" type="text" class="form-control" readonly placeholder="{{ prefix }}...">
+            </div>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button id="reserveBtn" type="submit" class="btn btn-primary btn-lg" disabled>Reserve Filename</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

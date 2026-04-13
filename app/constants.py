@@ -1,0 +1,41 @@
+MODULES = {
+    "COM": "Compras",
+    "EST": "Estoque e Custos",
+    "FAT": "Faturamento",
+    "FIN": "Financeiro",
+    "FIS": "Livros Fiscais / Automação Fiscal",
+    "CTB": "Contabilidade Gerencial",
+    "GPE": "Gestão de Pessoal (Recursos Humanos)",
+    "PCP": "Planejamento e Controle da Produção",
+    "WMS": "Gestão de Armazéns (Warehouse Management System)",
+    "TMS": "Gestão de Transportes",
+    "PDV": "Front Loja / Ponto de Venda (PDV)",
+    "CRM": "Customer Relationship Management",
+    "ATF": "Ativo Fixo",
+    "PMS": "Gestão de Projetos",
+    "GCT": "Gestão de Contratos",
+    "PCO": "Planejamento e Controle Orçamentário",
+    "ORG": "Arquitetura Organizacional",
+    "TMK": "Telemarketing / Call Center",
+    "TRM": "Treinamento",
+    "QMT": "Metrologia (Laboratório)",
+    "TEC": "Field Service (Assistência Técnica)",
+    "PLS": "Plano de Saúde",
+    "JUR": "Gestão de Assuntos Jurídicos",
+    "ACD": "Automação e Coleta de Dados",
+    "QDO": "Controle de Documentos",
+    "QCP": "Controle Estatístico de Processos",
+    "QAD": "Controle de Auditoria",
+    "OMS": "Gestão de Distribuição (OMS)",
+    "TCF": "RH Online",
+}
+
+TYPES = {
+    "a": "Crud",
+    "c": "Consulta",
+    "r": "Relatorio",
+    "f": "Funcoes genericas",
+    "w": "Web",
+}
+
+PREFIX = "RC"
